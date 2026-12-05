@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carl Chen</title>
+<meta name="description" content="Carl Chen, Harvard ’30. Custom keyboards, 3D scanning and digital storytelling, prototypes, cinematography and photography.">
+<meta name="theme-color" content="#FBF1E3">
+<meta property="og:title" content="Carl Chen">
+<meta property="og:description" content="I make objects, and tell the stories around them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://carlchen.me/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23FFB27D'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/routed-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>
+/* "intro" holds the opening lines back until the keyboard's opening has played; it is always lifted, whatever happens */
+(function (c) {
+  c.add('js');
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { c.add('intro', 'intro-name'); setTimeout(function () { c.remove('intro', 'intro-name'); }, 7000); }
+})(document.documentElement.classList);
+</script>
+</head>
+<body>
+<a class="skip" href="#scanning">Skip the keyboard</a>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header class="bar">
+  <a class="mark" href="#top">Carl Chen</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Sections">
+    <a href="#scanning">Scanning</a>
+    <a href="#prototypes">Prototypes</a>
+    <a href="#film">Film and photo</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============================================================ the keyboard: cover, then the plate, then the stack -->
+<section class="kb" id="top" aria-label="Keyboards">
+  <div class="kb-pin">
+    <div class="stage" id="stage-kb"></div>
+    <svg class="ov" id="kb-ov" aria-hidden="true"></svg>
+
+    <div class="panel cover" data-panel="cover">
+      <h1>Carl Chen</h1>
+      <p class="lede">I make objects, and tell the stories around them.</p>
+      <p class="sub">Harvard ’30. Mechanical and biomedical engineering, product design, creative technology and social impact.</p>
+    </div>
+
+    <div class="panel keys" data-panel="keys">
+      <h2>Keyboards</h2>
+      <div class="swap">
+        <div data-body="about">
+          <p>In 11th grade I received a Cabot grant to design and build a modular, programmable keyboard. I have built more than ten keyboards, some on commission, including a wooden one I made from scratch.</p>
+          <p>Each build takes PCB design, soldering and tuning.</p>
+        </div>
+        <div data-body="builds">
+          <p>I post my builds on Instagram.</p>
+          <a class="key" href="https://www.instagram.com/HarvardClicks/" target="_blank" rel="noopener">@HarvardClicks</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 3D scanning and digital storytelling -->
+<section id="scanning" aria-labelledby="scanning-h">
+  <header class="head rise"><h2 id="scanning-h">3D Scanning and Digital Storytelling</h2></header>
+
+  <ul class="scans">
+    <li data-obj="pot"><div class="view"></div><p>Pot</p></li>
+    <li data-obj="drill"><div class="view"></div><p>Pump drill</p></li>
+    <li data-obj="vertebra"><div class="view"></div><p>Whale vertebra</p></li>
+  </ul>
+
+  <div class="story">
+    <div class="rise">
+      <h3>Artifacts of Arrival</h3>
+      <p>Artifacts of Arrival is a digital museum I created to preserve the stories behind objects immigrants brought to the United States. I invited volunteers across Massachusetts to share personal objects through 3D scanning and story documentation.</p>
+      <p>The project began with a silk handkerchief my father brought from China, and it received the Marina Keegan Fellowship.</p>
+    </div>
+    <div class="rise" style="--d: 0.06s">
+      <h3>Museums and teaching</h3>
+      <p>As a museum intern and volunteer at the Somerville Museum, the Aquinnah Cultural Center and the Charles River Museum of Industry and Design, I digitized and 3D-scanned Civil War and Indigenous artifacts. The pot, drill and whale vertebra above are three of the objects I scanned.</p>
+      <p>In 2025 I founded an after-school program and developed its curriculum, teaching students in grades 5 to 8 digital storytelling through 3D imaging of cultural artifacts.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ prototypes -->
+<section id="prototypes" aria-labelledby="prototypes-h">
+  <header class="head rise"><h2 id="prototypes-h">Prototypes</h2></header>
+
+  <div class="protos">
+    <article class="proto" data-obj="wheel">
+      <div class="view"></div>
+      <div class="proto-text rise">
+        <h3>Water wheel exhibit</h3>
+        <p>I designed an interactive water-wheel exhibit for the Charles River Museum of Industry and Design. This model is the prototype.</p>
+      </div>
+    </article>
+
+    <article class="proto" data-obj="scaf">
+      <div class="view"></div>
+      <div class="proto-text rise">
+        <h3>Tissue scaffolds</h3>
+        <p>As a research intern at the Shin Lab at Brigham and Women’s Hospital in 2024 and 2025, I supported research applying 3D printing to the design of blood vessels and muscle fibers with cultured cells. These are six scaffold designs I modeled. Each one is 6 × 6 × 3 mm.</p>
+      </div>
+    </article>
+
+    <article class="proto" data-obj="ring">
+      <div class="view"></div>
+      <div class="proto-text rise">
+        <h3>UnSaid</h3>
+        <p>UnSaid is a ring for getting a thought down in the middle of a conversation without reaching for a phone. I’m building it with a friend from the University of Michigan.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============================================================ cinematography and photography -->
+<section id="film" aria-labelledby="film-h">
+  <header class="head rise"><h2 id="film-h">Cinematography and Photography</h2></header>
+
+  <!-- the film, and beside it what I do with a camera that moves -->
+  <div class="media">
+    <video class="rise" muted loop playsinline preload="none" poster="assets/img/paper-boat.webp" data-src="assets/video/pen-film-loop.mp4" aria-label="A paper boat floating on rainy water"></video>
+    <div class="media-text rise" style="--d: 0.06s">
+      <h3>Cinematography</h3>
+      <p>I shoot and edit my own video, from a short film to social content and explainer reels. I have done marketing for the startup Tapd and now lead it for the IOP Governance Lab, and my videos have reached hundreds of thousands of views across social media.</p>
+      <p>This loop is a few seconds from my short film about pens.</p>
+      <div class="key-row">
+        <a class="key" href="https://drive.google.com/file/d/1ZIKIGdjxJ2Kw4k36evEQXEVOK4uIglQN/view" target="_blank" rel="noopener">Watch my work</a>
+        <a class="key" href="https://www.tiktok.com/@ItsSpathe" target="_blank" rel="noopener">@ItsSpathe on TikTok</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- two photographs, and beside them what I do with one that doesn't -->
+  <div class="media">
+    <div class="pair">
+      <img class="rise" src="assets/img/iphone-01.webp" width="1200" height="1600" loading="lazy" alt="A city intersection framed by colorful signs and tall buildings">
+      <img class="rise" style="--d: 0.06s" src="assets/img/iphone-02.webp" width="1200" height="1600" loading="lazy" alt="An adult and a child crossing a sunlit lane lined with bicycles and plants">
+    </div>
+    <div class="media-text rise" style="--d: 0.12s">
+      <h3>Photography</h3>
+      <p>I shoot with a Sony a6400 and on my iPhone. I took both of these photographs on the iPhone.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ about -->
+<section id="about" aria-labelledby="about-h">
+  <header class="head rise"><h2 id="about-h">About</h2></header>
+
+  <div class="about-grid">
+    <figure class="portrait rise">
+      <img src="assets/img/carl-portrait.webp" width="1066" height="1332" loading="lazy" alt="Carl Chen, smiling, in a navy suit and striped tie on campus">
+    </figure>
+
+    <div class="bio rise" style="--d: 0.06s">
+      <p class="lede">I’m a Harvard student in the Class of 2030, interested in mechanical and biomedical engineering, product design, creative technology and social impact.</p>
+      <p>I turn ideas into projects and experiences, from 3D-scanned cultural artifacts to educational programs and prototypes. I also love telling stories through video and photography.</p>
+      <dl class="now">
+        <div><dt>Now</dt><dd>Learning After Effects: motion graphics, compositing and animation.</dd></div>
+        <div><dt>Next</dt><dd>Building UnSaid.</dd></div>
+        <div><dt>Outside</dt><dd>I play pickleball and build custom keyboards. I post the builds on Instagram, <a href="https://www.instagram.com/HarvardClicks/" target="_blank" rel="noopener">@HarvardClicks</a>.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ experience -->
+<section id="experience" aria-labelledby="experience-h">
+  <header class="head rise"><h2 id="experience-h">Experience</h2></header>
+
+  <div class="cv">
+    <section class="cv-group rise">
+      <h3>This year</h3>
+      <ul class="cols five">
+        <li class="role">
+          <span class="cap" aria-hidden="true">GovLab</span>
+          <h4>Chief Marketing Officer</h4>
+          <p class="org">IOP Governance Lab</p>
+          <p>I lead marketing for the Harvard Institute of Politics incubator that supports early-stage social-impact startups.</p>
+        </li>
+        <li class="role">
+          <span class="cap" aria-hidden="true">BSG</span>
+          <h4>Analyst</h4>
+          <p class="org">Behavioral Strategy Group</p>
+          <p>I’m on a client case team, analyzing where AI can be brought into visual storytelling.</p>
+        </li>
+        <li class="role">
+          <span class="cap" aria-hidden="true">Product Lab</span>
+          <h4>Associate Product Manager</h4>
+          <p class="org">HCS Product Lab</p>
+          <p>I’m on a product-design case team that is integrating AI for a client.</p>
+        </li>
+        <li class="role">
+          <span class="cap" aria-hidden="true">T4SG</span>
+          <h4>UI/UX Designer</h4>
+          <p class="org">HCS Tech for Social Good</p>
+          <p>I’m redesigning UNICEF’s analytics page through Harvard’s pro bono technology organization.</p>
+        </li>
+        <li class="role">
+          <span class="cap" aria-hidden="true">Tapd</span>
+          <h4>Summer Intern</h4>
+          <p class="org">Tapd, summer 2026</p>
+          <p>I gave product-design input and made promotional marketing content for the startup.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-group rise">
+      <h3>Internships and research</h3>
+      <ul class="cols three">
+        <li>
+          <h4>Museum intern and volunteer</h4>
+          <p class="org">Somerville Museum, Aquinnah Cultural Center, Charles River Museum of Industry and Design, 2024 to 2026</p>
+          <p>I digitized and 3D-scanned Civil War and Indigenous artifacts, and designed an interactive water-wheel exhibit at the Charles River Museum of Industry and Design.</p>
+        </li>
+        <li>
+          <h4>Research Intern, Shin Lab</h4>
+          <p class="org">Brigham and Women’s Hospital, 2024 and 2025</p>
+          <p>I supported research applying 3D printing to the design of blood vessels and muscle fibers with cultured cells.</p>
+        </li>
+        <li>
+          <h4>Intern, Institute of Contemporary Art</h4>
+          <p class="org">Boston, 2025</p>
+          <p>I trained in art digitization with Illustrator and Photoshop, worked with professional artists and supported community arts.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-group rise">
+      <h3>Before Harvard <small>Buckingham Browne &amp; Nichols School, 2012 to 2026, cum laude</small></h3>
+      <ul class="cols four">
+        <li>
+          <h4>Senior class president</h4>
+          <p>I led class meetings, planned grade and school-wide events and advocated for student-led initiatives. I also served on the student council in my freshman and junior years.</p>
+        </li>
+        <li>
+          <h4>Founder, HacKnight</h4>
+          <p>I founded and ran my school’s first 36-hour programming event, with workshops, guest speakers and design challenges for more than 100 students from across the country. Two I-Grants funded it.</p>
+        </li>
+        <li>
+          <h4>Founder and co-president, Designing for Impact</h4>
+          <p>I founded a club exploring how object design shapes functionality, education and perspective, with renovation projects at school and at Mass General Brigham.</p>
+        </li>
+        <li>
+          <h4>Robotics team captain</h4>
+          <p>I led five-person VEX teams: I tracked progress, recruited members, taught design thinking and set game strategy. 2nd place in the MIT CubeSAT national competition.</p>
+        </li>
+        <li>
+          <h4>Peer Tutor Leader</h4>
+          <p>Faculty selected me to lead tutoring and educational programming. I partnered with Harvard’s Academic Resource Center.</p>
+        </li>
+        <li>
+          <h4>Editor-in-chief, CHASM, and production manager, The Vanguard</h4>
+          <p>I coordinated the STEM magazine’s issues, editors and writers, and created the school newspaper’s visuals.</p>
+        </li>
+        <li>
+          <h4>Latin Club president</h4>
+          <p>I competed in Certamen. 1st place at the Holy Cross Latin Certamen and a silver medal on the National Latin Exam.</p>
+        </li>
+        <li>
+          <h4>Co-founder, Penny for a House</h4>
+          <p>The club set out to trade a single penny up to a house.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cv-group rise">
+      <h3>Skills</h3>
+      <ul class="caps">
+        <li>3D CAD</li><li>3D scanning</li><li>3D printing</li><li>Prototyping</li><li>PCB design</li><li>Soldering</li><li>Illustrator</li><li>Photoshop</li><li>Canva</li><li>Photography</li><li>Cinematography</li><li>Video editing</li><li>Curriculum design</li><li>Research</li>
+      </ul>
+    </section>
+
+    <!-- four pictures cut to one height: the event's mascot, then the club's shop work and garden -->
+    <div class="shots rise">
+      <img src="assets/img/hacknight-knight.webp" width="380" height="380" loading="lazy" alt="The HacKnight mascot, a knight in armor typing on a laptop">
+      <img src="assets/img/step-stool.webp" width="384" height="512" loading="lazy" alt="A wooden step stool built in the shop">
+      <img src="assets/img/lumber.webp" width="384" height="512" loading="lazy" alt="Lumber being measured and cut on a workbench">
+      <img src="assets/img/garden.webp" width="480" height="360" loading="lazy" alt="A school garden in full bloom beside a brick building">
+      <p>HacKnight</p>
+      <p>Designing for Impact</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ contact -->
+<section id="contact" aria-labelledby="contact-h">
+  <header class="head rise"><h2 id="contact-h">Send me a note</h2></header>
+  <div class="note-stage"><div class="stage" id="stage-note"></div></div>
+  <div class="contact-in">
+    <form class="note rise" id="note" action="mailto:carlchen@college.harvard.edu" method="get">
+      <label for="note-text">Your note</label>
+      <textarea id="note-text" name="body" rows="2" placeholder="Hi Carl,"></textarea>
+      <div class="note-row">
+        <button type="submit" class="key primary">Open in mail</button>
+        <button type="button" class="key" id="copy" data-email="carlchen@college.harvard.edu">Copy my email</button>
+      </div>
+    </form>
+    <ul class="links rise">
+      <li><a href="mailto:carlchen@college.harvard.edu"><span>Email</span><i>carlchen@college.harvard.edu</i></a></li>
+      <li><a href="https://www.instagram.com/HarvardClicks/" target="_blank" rel="noopener"><span>Instagram</span><i>@HarvardClicks</i></a></li>
+      <li><a href="https://www.tiktok.com/@ItsSpathe" target="_blank" rel="noopener"><span>TikTok</span><i>@ItsSpathe</i></a></li>
+      <li><a href="https://www.linkedin.com/in/carl-chen-a517b035b/" target="_blank" rel="noopener"><span>LinkedIn</span><i>carl-chen</i></a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <span>Carl Chen, 2026</span>
+  <a href="#top">Back to top</a>
+</footer>
+
+<script src="js/page.js"></script>
+<script src="js/gl.js"></script>
+<script src="js/keyboard.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
