@@ -14,9 +14,9 @@
   const SVG = 'http://www.w3.org/2000/svg';
   CC.smooth = smooth; CC.span = span; CC.lerp = lerp;
 
-  /* Without WebGL (or with ?flat) the page reads as plain text; the stylesheet lays it out. */
+  /* Without WebGL (or with ?flat, or ?edit while the text is being changed) the page reads as plain text; the stylesheet lays it out. */
   let E = null;
-  try { if (!/[?&]flat\b/.test(location.search)) E = CC.createEngine($('#gl')); } catch (err) { console.error(err); }
+  try { if (!/[?&](flat|edit)\b/.test(location.search)) E = CC.createEngine($('#gl')); } catch (err) { console.error(err); }
   if (!E) { root.classList.add('no-gl'); root.classList.remove('intro', 'intro-name'); return; }
   root.classList.add('gl');
 

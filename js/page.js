@@ -9,6 +9,9 @@
   const $$ = (s, el = doc) => Array.from(el.querySelectorAll(s));
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* index.html?edit: every piece of text can be clicked and changed, then saved as a new index.html (see edit.js) */
+  if (/[?&]edit\b/.test(location.search)) { const s = doc.createElement('script'); s.src = 'js/edit.js'; doc.body.appendChild(s); }
+
   /* the menu */
   const menu = $('.menu'), nav = $('#nav');
   if (menu && nav) {
